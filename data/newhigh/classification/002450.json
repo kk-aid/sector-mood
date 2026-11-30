@@ -1,0 +1,20 @@
+{
+  "code": "002450",
+  "company": {
+    "corp_code": "00127857",
+    "corp_name": "(주)삼익악기",
+    "stock_code": "002450",
+    "corp_cls": "Y",
+    "induty_code": "33201"
+  },
+  "checked_on": "2026-11-30",
+  "receipt": "20261112000521",
+  "report_name": "분기보고서 (2026.09)",
+  "filing_date": "20261112",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000521",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}
