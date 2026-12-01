@@ -31,24 +31,25 @@
   "2026-11-02",
   "2026-11-09",
   "2026-11-16",
-  "2026-11-23"
+  "2026-11-23",
+  "2026-11-30"
  ],
- "generated": "2026-11-28 13:07 KST",
- "last_day": "2026-11-27",
- "universe": "2026-11",
- "n_stocks": 2528,
+ "generated": "2026-12-01 20:07 KST",
+ "last_day": "2026-11-30",
+ "universe": "2026-12",
+ "n_stocks": 2482,
  "min_mcap": 1000000000.0,
  "currency": "달러",
  "market": "us",
  "label": "미국",
  "flag": "🇺🇸",
- "classification_fingerprint": "4ff8d71cf17fdf1afa7f07c0bc791eeebb0abd2a3d16c999d4276b780fe34f85",
+ "classification_fingerprint": "8b5edfa530cca0cf1987e11f5f10678e98b4038e276e83da6ff90e3babd91d42",
  "classification": {
   "sector": "토스 대분류",
   "industry": "토스 전체 소속, 미등록 별도",
   "counts": {
-   "toss": 2434,
-   "unmapped": 94
+   "toss": 2394,
+   "unmapped": 88
   },
   "basis": "현재 분류 기준 재집계",
   "overlap": true
