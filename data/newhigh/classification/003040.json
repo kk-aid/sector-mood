@@ -1,0 +1,20 @@
+{
+  "code": "003040",
+  "company": {
+    "corp_code": "00163044",
+    "corp_name": "한일약품공업(주)",
+    "stock_code": "003040",
+    "corp_cls": "E",
+    "induty_code": "21212"
+  },
+  "checked_on": "2026-12-07",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

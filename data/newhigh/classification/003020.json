@@ -1,0 +1,20 @@
+{
+  "code": "003020",
+  "company": {
+    "corp_code": "00107446",
+    "corp_name": "(주)남양",
+    "stock_code": "003020",
+    "corp_cls": "E",
+    "induty_code": "13922"
+  },
+  "checked_on": "2026-12-07",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

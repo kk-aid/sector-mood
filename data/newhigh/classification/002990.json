@@ -1,0 +1,20 @@
+{
+  "code": "002990",
+  "company": {
+    "corp_code": "00106313",
+    "corp_name": "금호건설(주)",
+    "stock_code": "002990",
+    "corp_cls": "Y",
+    "induty_code": "41112"
+  },
+  "checked_on": "2026-12-07",
+  "receipt": "20261112000211",
+  "report_name": "분기보고서 (2026.09)",
+  "filing_date": "20261112",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000211",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

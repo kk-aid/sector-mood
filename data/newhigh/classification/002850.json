@@ -1,0 +1,20 @@
+{
+  "code": "002850",
+  "company": {
+    "corp_code": "00141334",
+    "corp_name": "영풍산업주식회사",
+    "stock_code": "002850",
+    "corp_cls": "E",
+    "induty_code": "06200"
+  },
+  "checked_on": "2026-12-07",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

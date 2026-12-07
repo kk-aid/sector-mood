@@ -1,0 +1,20 @@
+{
+  "code": "356680",
+  "company": {
+    "corp_code": "01372782",
+    "corp_name": "(주)엑스게이트",
+    "stock_code": "356680",
+    "corp_cls": "K",
+    "induty_code": "58221"
+  },
+  "checked_on": "2026-12-07",
+  "receipt": "20261116001052",
+  "report_name": "분기보고서 (2026.09)",
+  "filing_date": "20261116",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001052",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}
