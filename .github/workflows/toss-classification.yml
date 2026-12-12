@@ -62,21 +62,31 @@ jobs:
         if: inputs.dry_run != true
         shell: py -3 {0}
         run: |
+          import shutil
           import subprocess
-          def git(*args):
-              return subprocess.run(["git", *args], check=True)
+          import tempfile
+          from pathlib import Path
+          def git(*args, check=True):
+              return subprocess.run(["git", *args], check=check)
+          # labels.json is regenerated in full, so keep this run's copy and lay it
+          # on top of the latest main instead of rebasing (no merge conflicts).
+          src = Path("data/newhigh/toss/labels.json")
+          backup = Path(tempfile.gettempdir()) / "toss-labels.json"
+          shutil.copyfile(src, backup)
+          # The self-hosted workspace persists between runs: drop any rebase an
+          # earlier failed run left behind, without touching the working tree.
+          git("rebase", "--quit", check=False)
           git("config", "user.name", "sector-mood-bot")
           git("config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
-          git("add", "data/newhigh/toss")
-          result = subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode
-          if result == 0:
-              raise SystemExit(0)
-          if result != 1:
-              raise SystemExit(result)
-          git("commit", "-m", "classification: sync Toss sector memberships")
           for attempt in range(5):
-              git("pull", "--rebase", "--autostash")
-              if subprocess.run(["git", "push"]).returncode == 0:
+              git("fetch", "origin", "main")
+              git("reset", "--hard", "origin/main")
+              shutil.copyfile(backup, src)
+              git("add", str(src))
+              if subprocess.run(["git", "diff", "--cached", "--quiet"]).returncode == 0:
+                  raise SystemExit(0)
+              git("commit", "-m", "classification: sync Toss sector memberships")
+              if subprocess.run(["git", "push", "origin", "HEAD:main"]).returncode == 0:
                   break
           else:
               raise SystemExit("Could not push classification cache after 5 attempts")
