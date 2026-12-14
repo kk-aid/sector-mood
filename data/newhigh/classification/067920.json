@@ -1,0 +1,20 @@
+{
+  "code": "067920",
+  "company": {
+    "corp_code": "00364847",
+    "corp_name": "(주)이글루코퍼레이션",
+    "stock_code": "067920",
+    "corp_cls": "K",
+    "induty_code": "639"
+  },
+  "checked_on": "2026-12-14",
+  "receipt": "20261111000183",
+  "report_name": "분기보고서 (2026.09)",
+  "filing_date": "20261111",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000183",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

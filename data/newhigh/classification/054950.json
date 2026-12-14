@@ -1,0 +1,20 @@
+{
+  "code": "054950",
+  "company": {
+    "corp_code": "00361381",
+    "corp_name": "(주)제이브이엠",
+    "stock_code": "054950",
+    "corp_cls": "K",
+    "induty_code": "29192"
+  },
+  "checked_on": "2026-12-14",
+  "receipt": "20261116000448",
+  "report_name": "분기보고서 (2026.09)",
+  "filing_date": "20261116",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000448",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

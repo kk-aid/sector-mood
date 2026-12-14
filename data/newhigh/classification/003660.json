@@ -1,0 +1,20 @@
+{
+  "code": "003660",
+  "company": {
+    "corp_code": "00102821",
+    "corp_name": "고려시멘트(주)",
+    "stock_code": "003660",
+    "corp_cls": "E",
+    "induty_code": "23311"
+  },
+  "checked_on": "2026-12-14",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

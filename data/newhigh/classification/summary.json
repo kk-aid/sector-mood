@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "run": {
     "selected": 40,
     "success": 40,
@@ -1443,6 +1443,34 @@
       "candidates": []
     },
     {
+      "code": "003450",
+      "name": "케이비증권 주식회사",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001123",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003460",
+      "name": "유화증권(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000858",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003470",
+      "name": "유안타증권(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000197",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003480",
+      "name": "(주)한진중공업홀딩스",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000495",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
       "code": "003490",
       "name": "(주)대한항공",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002803",
@@ -1450,9 +1478,156 @@
       "candidates": []
     },
     {
+      "code": "003520",
+      "name": "영진약품(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000909",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003530",
+      "name": "한화투자증권(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000432",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003540",
+      "name": "대신증권(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001261",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003550",
+      "name": "(주)LG",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001243",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003560",
+      "name": "(주)아이에이치큐",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000705",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003570",
+      "name": "SNT다이내믹스(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000247",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003580",
+      "name": "에이치엘비글로벌(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000381",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003590",
+      "name": "광덕물산(주)",
+      "source_url": null,
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003600",
+      "name": "SK(주)",
+      "source_url": null,
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003610",
+      "name": "(주)방림",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814000394",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003620",
+      "name": "케이지모빌리티(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000726",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003640",
+      "name": "유니온스틸(주)",
+      "source_url": null,
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003650",
+      "name": "미창석유공업(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000431",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003660",
+      "name": "고려시멘트(주)",
+      "source_url": null,
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003670",
+      "name": "(주)포스코퓨처엠",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000351",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003680",
+      "name": "한성기업(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000233",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003690",
+      "name": "코리안리재보험(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130000675",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003720",
+      "name": "(주)삼영",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001147",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
       "code": "003780",
       "name": "진양산업(주)",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000411",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003800",
+      "name": "(주)에이스침대",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000954",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "003830",
+      "name": "대한화섬(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001735",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "004690",
+      "name": "삼천리(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000514",
       "status": "needs_review",
       "candidates": []
     },
@@ -1471,6 +1646,20 @@
       "candidates": []
     },
     {
+      "code": "006840",
+      "name": "AK홀딩스(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001765",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "010280",
+      "name": "(주)아이티센엔텍",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000355",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
       "code": "010580",
       "name": "(주)에스엠벡셀",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002786",
@@ -1485,6 +1674,13 @@
       "candidates": []
     },
     {
+      "code": "011200",
+      "name": "에이치엠엠(주) ",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000381",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
       "code": "012030",
       "name": "(주) DB Inc.",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002948",
@@ -1495,6 +1691,13 @@
       "code": "012750",
       "name": "(주)에스원",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001584",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "013990",
+      "name": "(주)아가방앤컴퍼니",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000650",
       "status": "needs_review",
       "candidates": []
     },
@@ -1583,6 +1786,20 @@
       "candidates": []
     },
     {
+      "code": "041460",
+      "name": "한국전자인증(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001313",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "042510",
+      "name": "라온시큐어(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001256",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
       "code": "050120",
       "name": "(주)ES큐브",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002915",
@@ -1618,6 +1835,13 @@
       "candidates": []
     },
     {
+      "code": "054950",
+      "name": "(주)제이브이엠",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000448",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
       "code": "059100",
       "name": "(주)아이컴포넌트",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260811000310",
@@ -1642,6 +1866,13 @@
       "code": "067010",
       "name": "(주)이씨에스텔레콤",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260811000105",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "067920",
+      "name": "(주)이글루코퍼레이션",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000183",
       "status": "needs_review",
       "candidates": []
     },
@@ -1730,9 +1961,30 @@
       "candidates": []
     },
     {
+      "code": "122830",
+      "name": "(주)원포유",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002145",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
       "code": "130580",
       "name": "(주)나이스디앤비",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000307",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "131090",
+      "name": "(주)시큐브",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002136",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "136540",
+      "name": "(주)윈스테크넷",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001351",
       "status": "needs_review",
       "candidates": []
     },
@@ -1761,6 +2013,13 @@
       "code": "159010",
       "name": "(주)아스플로",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260813001412",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "170790",
+      "name": "(주)파이오링크",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000063",
       "status": "needs_review",
       "candidates": []
     },
@@ -1803,6 +2062,13 @@
       "code": "219130",
       "name": "주식회사 타이거일렉",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814002236",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "244920",
+      "name": "주식회사 에이플러스에셋어드바이저",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000071",
       "status": "needs_review",
       "candidates": []
     },
@@ -1912,6 +2178,13 @@
       "candidates": []
     },
     {
+      "code": "443670",
+      "name": "주식회사 에스피소프트",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000944",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
       "code": "446440",
       "name": "(주)에피바이오텍",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260323001434",
@@ -1922,6 +2195,13 @@
       "code": "453340",
       "name": "주식회사 현대그린푸드",
       "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260814003465",
+      "status": "needs_review",
+      "candidates": []
+    },
+    {
+      "code": "465480",
+      "name": "인스피언(주)",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000932",
       "status": "needs_review",
       "candidates": []
     },
