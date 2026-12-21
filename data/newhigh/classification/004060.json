@@ -1,0 +1,20 @@
+{
+  "code": "004060",
+  "company": {
+    "corp_code": "00133511",
+    "corp_name": "(주)SG세계물산",
+    "stock_code": "004060",
+    "corp_cls": "Y",
+    "induty_code": "46800"
+  },
+  "checked_on": "2026-12-21",
+  "receipt": "20261113000532",
+  "report_name": "분기보고서 (2026.09)",
+  "filing_date": "20261113",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000532",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

@@ -1,0 +1,20 @@
+{
+  "code": "273060",
+  "company": {
+    "corp_code": "01236532",
+    "corp_name": "(주)와이즈버즈",
+    "stock_code": "273060",
+    "corp_cls": "K",
+    "induty_code": "713"
+  },
+  "checked_on": "2026-12-21",
+  "receipt": "20261111000395",
+  "report_name": "분기보고서 (2026.09)",
+  "filing_date": "20261111",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000395",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

@@ -1,0 +1,20 @@
+{
+  "code": "003990",
+  "company": {
+    "corp_code": "00136235",
+    "corp_name": "(주)BHK",
+    "stock_code": "003990",
+    "corp_cls": "E",
+    "induty_code": "46800"
+  },
+  "checked_on": "2026-12-21",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

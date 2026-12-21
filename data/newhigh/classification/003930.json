@@ -1,0 +1,20 @@
+{
+  "code": "003930",
+  "company": {
+    "corp_code": "00124513",
+    "corp_name": "(주)부흥",
+    "stock_code": "003930",
+    "corp_cls": "E",
+    "induty_code": "14111"
+  },
+  "checked_on": "2026-12-21",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

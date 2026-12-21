@@ -1,0 +1,20 @@
+{
+  "code": "003900",
+  "company": {
+    "corp_code": "00164292",
+    "corp_name": "주식회사 동원데어리푸드",
+    "stock_code": "003900",
+    "corp_cls": "E",
+    "induty_code": "10421"
+  },
+  "checked_on": "2026-12-21",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

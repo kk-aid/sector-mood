@@ -1,0 +1,20 @@
+{
+  "code": "004430",
+  "company": {
+    "corp_code": "00134963",
+    "corp_name": "송원산업(주)",
+    "stock_code": "004430",
+    "corp_cls": "Y",
+    "induty_code": "20499"
+  },
+  "checked_on": "2026-12-21",
+  "receipt": "20261113000345",
+  "report_name": "분기보고서 (2026.09)",
+  "filing_date": "20261113",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000345",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}
