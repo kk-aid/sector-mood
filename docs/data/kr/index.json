@@ -37,8 +37,8 @@
   "2026-12-14",
   "2026-12-21"
  ],
- "generated": "2026-12-23 00:18 KST",
- "last_day": "2026-12-21",
+ "generated": "2026-12-24 00:12 KST",
+ "last_day": "2026-12-22",
  "universe": "2026-12",
  "n_stocks": 617,
  "min_mcap": 300000000000.0,
@@ -46,13 +46,13 @@
  "market": "kr",
  "label": "한국",
  "flag": "🇰🇷",
- "classification_fingerprint": "6ad5178ca5c370ed987b211fa4c89fbe4e9005dca0f81378149cc84d096d55ed",
+ "classification_fingerprint": "58df32145527bf7540a6ef1dee110604b4b99f5593f851e1bf2f84ee878ae519",
  "classification": {
   "sector": "토스 대분류",
   "industry": "토스 전체 소속, 미등록 별도",
   "counts": {
-   "toss": 609,
-   "unmapped": 8
+   "unmapped": 616,
+   "reviewed": 1
   },
   "basis": "현재 분류 기준 재집계",
   "overlap": true
