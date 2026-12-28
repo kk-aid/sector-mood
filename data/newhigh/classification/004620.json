@@ -1,0 +1,20 @@
+{
+  "code": "004620",
+  "company": {
+    "corp_code": "00128759",
+    "corp_name": "캠브리지코오롱(주)",
+    "stock_code": "004620",
+    "corp_cls": "E",
+    "induty_code": "14111"
+  },
+  "checked_on": "2026-12-28",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

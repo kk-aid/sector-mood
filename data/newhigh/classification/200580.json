@@ -1,0 +1,20 @@
+{
+  "code": "200580",
+  "company": {
+    "corp_code": "01018617",
+    "corp_name": "(주)메디쎄이",
+    "stock_code": "200580",
+    "corp_cls": "N",
+    "induty_code": "27199"
+  },
+  "checked_on": "2026-12-28",
+  "receipt": "20260327001807",
+  "report_name": "[기재정정]사업보고서 (2025.12)",
+  "filing_date": "20260327",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260327001807",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

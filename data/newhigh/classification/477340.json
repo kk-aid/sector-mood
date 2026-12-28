@@ -1,0 +1,20 @@
+{
+  "code": "477340",
+  "company": {
+    "corp_code": "01813377",
+    "corp_name": "에이치엠씨아이비제7호기업인수목적(주)",
+    "stock_code": "477340",
+    "corp_cls": "K",
+    "induty_code": "66199"
+  },
+  "checked_on": "2026-12-28",
+  "receipt": "20261117000141",
+  "report_name": "[기재정정]분기보고서 (2026.09)",
+  "filing_date": "20261117",
+  "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000141",
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

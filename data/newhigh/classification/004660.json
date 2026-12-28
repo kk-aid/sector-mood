@@ -1,0 +1,20 @@
+{
+  "code": "004660",
+  "company": {
+    "corp_code": "00115427",
+    "corp_name": "(주)신동방CP",
+    "stock_code": "004660",
+    "corp_cls": "E",
+    "induty_code": "10520"
+  },
+  "checked_on": "2026-12-28",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

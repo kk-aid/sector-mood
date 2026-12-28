@@ -1,0 +1,20 @@
+{
+  "code": "004550",
+  "company": {
+    "corp_code": "00161028",
+    "corp_name": "대우송도개발(주)",
+    "stock_code": "004550",
+    "corp_cls": "E",
+    "induty_code": "45110"
+  },
+  "checked_on": "2026-12-28",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}

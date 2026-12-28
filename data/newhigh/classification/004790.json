@@ -1,0 +1,20 @@
+{
+  "code": "004790",
+  "company": {
+    "corp_code": "00106492",
+    "corp_name": "(주)렉스엘이앤지",
+    "stock_code": "004790",
+    "corp_cls": "E",
+    "induty_code": "26"
+  },
+  "checked_on": "2026-12-28",
+  "receipt": null,
+  "report_name": null,
+  "filing_date": null,
+  "source_url": null,
+  "extract_status": "business_section_unavailable",
+  "candidates": [],
+  "revenue_evidence": [],
+  "status": "needs_review",
+  "note": "Keyword candidates only; not revenue-weighted. Customer/competitor/new-business mentions require human review."
+}
