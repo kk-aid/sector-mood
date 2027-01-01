@@ -38,22 +38,22 @@
   "2026-12-21",
   "2026-12-28"
  ],
- "generated": "2027-01-01 00:44 KST",
+ "generated": "2027-01-02 01:04 KST",
  "last_day": "2026-12-30",
- "universe": "2026-12",
- "n_stocks": 960,
+ "universe": "2027-01",
+ "n_stocks": 978,
  "min_mcap": 100000000000.0,
  "currency": "엔",
  "market": "jp",
  "label": "일본",
  "flag": "🇯🇵",
- "classification_fingerprint": "0eeddac03b4ae0c85143a7ab4779d105157a12c16f042aa74bcb674b2e0ed970",
+ "classification_fingerprint": "acfd73fae192826b88d68bf4f8fb28367f93db88e5a72fc1759c1047ddbcb888",
  "classification": {
   "sector": "토스 공통 대분류 매핑",
   "industry": "기존 업종 + 공시·IR 세부 검토",
   "counts": {
-   "jp_mapped": 773,
-   "provider": 183,
+   "jp_mapped": 784,
+   "provider": 190,
    "jp_reviewed": 4
   },
   "basis": "현재 분류 기준 재집계",
